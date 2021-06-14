@@ -3,7 +3,7 @@
 * [Modelo de base de datos](Modelo-contexto)
 
 #### Diagramas de secuencia
-* [Post inbound order](Post-inbound-order)
+* [Post-inboundOrder](Post-inbound-order)
 
 
 
