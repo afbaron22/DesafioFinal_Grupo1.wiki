@@ -4,6 +4,7 @@
 
 #### Diagramas de secuencia
 * [Post-inboundOrder](Post-inbound-order)
+* [Put-inboundOrder](Put-inboundOrder)
 
 
 
