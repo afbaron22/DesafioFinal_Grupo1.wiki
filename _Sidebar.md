@@ -7,5 +7,7 @@
 * [Put-inboundOrder](Put-inboundOrder)
 * [Get-listOfProducts](Get-list-of-products-by-id)
 * [orders](https://github.com/afbaron22/DesafioFinal_Grupo1/wiki/Diagramas-de-secuencia-agregar-productos-al-carrito)
+* [Authorization](Authenticate-user)
+* [Register user](Register-User)
 
 ------------
